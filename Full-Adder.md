@@ -21,8 +21,8 @@ And here is the design of the typical leapfrog circuit:
 
 ![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/LeapFrog.png)
 
-However, the way in which the Full Adder is implemented on the physical chip itself is very, very different, as can be seen by the schematic above. I have tried to recreate the schematic to the best of my ability in Logisim, and this is the result: 
+However, the way in which the Full Adder is implemented on the physical chip itself is very, very different, as can be seen by the schematic above. I have tried to recreate the schematic to the best of my ability in Logisim. However, depending on whether this uses Positive Logic or Negative Logic changes the design slightly.
 
-![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAddChip.png)
+![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAddChipV2.png)
 
 As you can see, it bears very little resemblance topographically to the typical adder stage shown above. However, I believe that this is closer to a multiplexer with various inputs and outputs to essentially recreate the logic of the Full Adder, similar to a ROM lookup table. However, I have yet to get this logic design functioning correctly.
