@@ -16,7 +16,3 @@ Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 There is some confusion as to what is considered a logic low versus logic high. The manual contradicts itself in a couple of places, and the design of the cards here implies that -3.5V is logic high and 0V is logic low and the computer utilizes negative logic. However, is the design shown in the manual for diode logic AND and OR gates.
 
 ![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/ANDOR1.png)
-
-
-
-
