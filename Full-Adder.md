@@ -10,4 +10,4 @@ This schematic was reverse engineered by tracing out each individual line on the
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
-![](https://github.com/Nakazoto/BendixG20/blob/main/Schematics/FullAdder_1713038B%20-%20Schematic.png)
+![](https://github.com/Nakazoto/BendixG20/blob/main/Schematics/FullAdder_1713038B_v2%20-%20Schematic.png)
