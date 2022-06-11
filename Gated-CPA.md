@@ -1,5 +1,5 @@
 # Gated CPA
-Information on the Gated CPA card here.
+As of this moment, very little is known about the Gated CPA. The reverse engineered schematic is located below, but the design is a bit out of my depth and wasn't something I recognized.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
