@@ -1,5 +1,5 @@
 # Emitter Follower 1705218A
-Information on the Full Adder card here.
+Information on the Emitter Follower card here.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
