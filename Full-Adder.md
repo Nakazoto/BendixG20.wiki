@@ -25,6 +25,7 @@ However, the Full Adder board that we have here doesn't include any of the leapf
 
 1. The Full Adder is built using essentially a multiplexer lookup table, similar to using a ROM to replace a collection of logic.
 2. There are six inputs, two inputs for each operand (A, B or Carry). Each operand input uses the operand and inverse operand. There are four outputs for sum and carry. Each gives the output and its inverse.
+3. In the logic diagram below I included three inverters to represent the inverse of each operand. These inverters are not included on the actual board. They operand and it's inverse are supplied by the registers or the propagate carry.
 
 ![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAddChipV3.png)
 
