@@ -21,8 +21,11 @@ And here is the design of the typical leapfrog circuit:
 
 ![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/LeapFrog.png)
 
-However, the way in which the Full Adder is implemented on the physical chip itself is very, very different, as can be seen by the schematic above. I have tried to recreate the schematic to the best of my ability in Logisim. However, depending on whether this uses Positive Logic or Negative Logic changes the design slightly.
+However, the Full Adder board that we have here doesn't include any of the leapfrog carry kill circuitry, that is all offloaded to other portions of the machine. This Full Adder board is simply just a single 1-bit Full Adder with two operands and a carry in providing a sum and a carry out. There are two unique things to note here however. 
 
-![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAddChipV2.png)
+1. The Full Adder is built using essentially a multiplexer lookup table, similar to using a ROM to replace a collection of logic.
+2. There are six inputs, two inputs for each operand (A, B or Carry). Each operand input uses the operand and inverse operand. There are four outputs for sum and carry. Each gives the output and its inverse.
 
-As you can see, it bears very little resemblance topographically to the typical adder stage shown above. However, I believe that this is closer to a multiplexer with various inputs and outputs to essentially recreate the logic of the Full Adder, similar to a ROM lookup table. However, I have yet to get this logic design functioning correctly.
+![](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAddChipV3.png)
+
+[Here is the Logisim file for download.](https://github.com/Nakazoto/BendixG20/blob/main/Extras/FullAdderChipV3.circ)
