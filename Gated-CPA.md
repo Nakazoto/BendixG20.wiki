@@ -1,5 +1,5 @@
 # Gated CPA
-As of this moment, very little is known about the Gated CPA. The reverse engineered schematic is located below, but the design is a bit out of my depth and wasn't something I recognized.
+Initially, this appears to be a sense amp for reading two columns of the core memory. The board has two threshold amps/latches that feed into what looks like an output amp. We believe the cross-coupled transistors with inductors in the amplifier serve as latches also. It is however a fairly uncommon configuration. Additionally, we're not sure why it's "gated", although pin 1 may be an effective "enable". Pin 3 may also be a bias voltage or "gate". The back-biased diodes on the transformer legs are obviously for switching spike elimination.
 
 Right click and "Save As..." or "Open Image in New Tab" for full resolution.
 
